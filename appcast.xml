@@ -2,5 +2,36 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Backspell</title>
+        <item>
+            <title>0.4.0</title>
+            <pubDate>Tue, 22 Dec 2026 15:47:53 +0200</pubDate>
+            <link>https://backspell.app/</link>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[The first public release of Backspell. It fixes text typed in the wrong keyboard layout.
+
+- **Fixes as you type.** A word typed in the wrong layout is corrected when you press Space, and the layout switches with it. Web addresses typed in the wrong layout are fixed too, with a few endings left alone.
+- **33 languages.** English, Russian and Ukrainian, and 30 more that work next to one of them. In a combination that is not accurate enough, Backspell leaves fixing to the shortcut.
+- **Double Shift** fixes the last word, a phrase or the selected text. Press it again for the next language.
+- **One ⌫ undoes a fix.** A word you undo twice is not fixed automatically again.
+- **The right layout before the first letter.** Backspell remembers the layout of each chat, tab and document. You can also set one layout for an app or a place.
+- **Your words.** List words to leave as typed and words to always fix, in all apps or in one.
+- **Private.** Your text never leaves the Mac. Password fields are left alone. The only network connection is the update check, and you can turn it off.
+- **Free and Pro.** Fixing by shortcut is free. Fixing as you type and the remembered layouts are free for 14 days, then need a Backspell Pro licence.
+- **Opens at login.** The first run offers it with a ticked box. If macOS does not allow it, Settings says so and where to turn it on.
+- **A first week that explains.** The layout at the cursor shows for the first seven days, and the first three fixes and offers say what happened.
+- **What Pro would have fixed.** At the free level the panel counts the words Pro would have fixed this week.
+- **The layout per app stays free.** After the trial Backspell still selects the layout you last typed in when you come back to an app.
+- **The trial in numbers, before it ends.** From the 11th day and on the last day the panel shows what Backspell did during the trial.
+- **Quiet while the screen is shared.** During a screen share or recording, fixes go on but the hint and the layout tag are hidden.
+- **A typo besides the wrong layout is offered.** A Russian or Ukrainian word typed with the English layout on and one key off is offered corrected under the cursor; Double Shift takes it. Never changed by itself.
+- **More office words.** Russian and Ukrainian verbs and nouns made from English, such as the words for merge, share, ticket and revert, are fixed like any other word.
+- **Surzhyk.** Russian words as chat writes them with Ukrainian letters, typed with the English layout on, are fixed into Ukrainian; plain Russian words stay Russian.
+- **One key for the next layout.** Optionally, a tap of Right ⌘ alone switches the layout.
+- **The first run shows the memory.** After the first fix, the welcome window shows that each chat keeps its layout.
+]]></description>
+            <enclosure url="https://github.com/unibrix/backspell-releases/releases/download/v0.4.0/Backspell-0.4.0.dmg" length="43203116" type="application/octet-stream" sparkle:edSignature="xBXAxuFlRILqu80KA3wayma4GW0i2VCBn9jPLhzT3kLAfJ3H+t6nUcpZv4skweSytn2vGo8NOPuQI19JrMAWAA=="/>
+        </item>
     </channel>
 </rss>
